@@ -113,14 +113,15 @@ level-2 random effect covariance matrix; the first row/column denotes the
 intercept variance and covariances across level-2 units and each subsequent
 row/column denotes a given predictor’s random slope variance and
 covariances across level-2 units (to be entered in the order listed by
-randomcovsl2_noncmc; by default, this argument is set to NULL)}
+random_covs12; by default, this argument is set to NULL)}
 
 \item{Tau3_noncmc}{For non-cluster-mean-centered model results, this is the
 level-3 random effect covariance matrix; the first row/column denotes the
 intercept variance and covariances across level-3 units and each subsequent
 row/column denotes a given predictor’s random slope variance and
 covariances across level-3 units (to be entered in the order listed by
-randomcovsl2_noncmc; by default, this argument is set to NULL)}
+random_covs13 followed by random_covs23; by default, this argument is set
+to NULL)}
 
 \item{l2clusterID_noncmc}{For non-cluster-mean-centered model results, this
 is the number (or variable name) corresponding to the column in the dataset
